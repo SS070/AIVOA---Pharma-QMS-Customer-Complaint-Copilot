@@ -5,6 +5,7 @@ Project: AIVOA Round 1 Full Stack Developer Assessment
 
 Project Overview
 An AI-powered Customer Complaint Management System built for the pharmaceutical manufacturing industry. This application streamlines the intake of quality complaints (API & FDF) by utilizing an AI agent to automatically parse documents, extract key entities, and conduct initial risk assessments before committing the data to a permanent Quality Management System (QMS) ledger.
+
 Implemented Features & Bonus Objectives
 •	Automated Data Extraction: Parses uploaded PDFs, text files, and emails to populate QMS fields.
 •	Interactive AI Copilot: Allows QA personnel to use natural language to update or correct extracted fields via a chat interface.
@@ -21,6 +22,7 @@ Technology Stack
 
 Getting Started & Installation
 Prerequisites
+Download the aivoa.zip
 •	Node.js (v18+ recommended)
 •	Python 3.12
 •	Groq API Key (Generate a free API key from the Groq Console: https://console.groq.com/keys)
